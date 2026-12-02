@@ -1,0 +1,6 @@
+results/*.mat
+*.asv
+*.m~
+*.fig
+*.pdf
+*.png

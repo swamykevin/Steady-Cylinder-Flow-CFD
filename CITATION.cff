@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this solver, please cite it using the metadata below."
+title: "Steady 2-D Incompressible Cylinder-Flow FVM Solver"
+type: software
+authors:
+  - family-names: Swamy
+    given-names: "Krysal Venissa"
+version: 1.0.0
+date-released: 2026-08-15
+license: MIT
+abstract: >-
+  MATLAB finite-volume solver for the steady incompressible Navier-Stokes
+  equations around a circular cylinder using an O-grid, potential-flow
+  initialization, bounded QUICK convection, central diffusion,
+  least-squares gradients and monolithic pressure-velocity coupling.
