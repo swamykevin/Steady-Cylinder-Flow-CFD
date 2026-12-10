@@ -13,6 +13,14 @@ The requested case is built in:
 | Free-stream speed, `Uinf` | 1 m/s |
 | Dynamic viscosity, `mu=rho*Uinf*D/Re_D` | 0.005 Pa·s |
 
+## Live Interactive Simulation
+
+[Launch Live Cylinder Flow Simulation](https://swamykevin.github.io/Steady-Cylinder-Flow-CFD/)
+
+Explore numerical potential flow around a circular cylinder, including interactive O-grid generation, velocity contours, pressure coefficients, streamlines and grid sensitivity.
+
+The application also supports visualization of viscous Navier-Stokes results exported from the original MATLAB solver.
+
 ## Important physical interpretation
 
 Two-dimensional cylinder flow at `Re_D=200` is intrinsically unsteady and develops periodic vortex shedding. A strictly steady computation therefore does **not** give the physical statistically periodic DNS solution. This package solves the full 360-degree O-grid without axisymmetry or reflection-symmetry projection and directly seeks a steady solution at `Re_D=200`.
